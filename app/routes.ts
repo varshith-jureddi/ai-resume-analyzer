@@ -1,5 +1,6 @@
 import { type RouteConfig, index, route} from "@react-router/dev/routes";
 
 export default [index("routes/home.tsx"),
-    route("/upload","routes/upload.tsx")
+    route("/upload","routes/upload.tsx"),
+    route('/resume/feedback','routes/feedback.tsx')
 ] satisfies RouteConfig;
